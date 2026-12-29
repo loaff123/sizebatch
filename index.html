@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>SizeBatch · Apparel prepack planner</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><nav>
+<strong><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true">
+<rect width="40" height="40" rx="10" fill="#392443"/>
+<path d="M8 11H32L27 16H8ZM8 18H27L32 23H8ZM8 25H32L27 30H8Z" fill="#ffb977"/></svg>SizeBatch</strong>
+<button id="help">Guide</button><button id="lang" lang="zh-Hans">简体中文</button>
+</nav></header>
+<main>
+<div class="row intro">
+<div><div class="eyebrow" id="category"></div><h1 id="title">Size mix planner</h1></div>
+<div class="tools">
+<select id="sample" disabled aria-label="Example"><option value="launch">Jersey launch</option><option value="basics">Basics</option><option value="custom" hidden>Custom</option></select>
+<button class="primary" id="edit" disabled>Edit order</button></div></div>
+<p id="info"></p><p id="error" role="alert"></p>
+<div id="board" hidden>
+<div class="grid">
+<section class="curve"><h2 id="capTitle"></h2><p id="capHint"></p>
+<div id="caps"></div><p id="delta"></p></section>
+<section class="sheet">
+<div id="stats" aria-live="polite"></div>
+<div class="row"><h2 id="mix"></h2><div class="tools"><button id="back">←</button><button id="jump"></button><button id="next">→</button></div></div>
+<div id="packs"></div><p id="planHint"></p>
+</section>
+</div>
+<section class="pairs">
+<h2 id="pairTitle"></h2>
+<p id="pairHint"></p>
+<div class="row"><label id="storeLabel" for="store"></label><select id="store"></select></div>
+<div id="links" aria-live="polite"></div>
+<p id="pairNote"></p>
+</section>
+<section class="dispatch">
+<div class="row"><h2 id="shipTitle"></h2>
+<div class="tools"><button id="file"></button><button id="json"></button><button id="csv" class="primary"></button></div></div>
+<p id="shipHint"></p>
+<div class="scroll" tabindex="0" role="region" aria-labelledby="shipTitle">
+<table id="table"></table></div>
+<p id="saveHint"></p></section></div>
+<footer id="footer"></footer></main>
+<dialog id="guide" aria-labelledby="guideTitle"><h2 id="guideTitle"></h2><div id="notes"></div><button id="close" class="primary" autofocus>Close</button></dialog>
+<dialog id="picker" aria-labelledby="pickTitle"><form id="seek" novalidate>
+<h2 id="pickTitle"></h2><p id="range"></p>
+<label><span id="rankLabel"></span><input id="rank" maxlength="80" inputmode="numeric" autofocus></label>
+<p role="alert" id="rankError"></p>
+<div class="tools"><button type="button" id="exit">Cancel</button><button class="primary" id="go">Show</button></div></form></dialog>
+<dialog id="editor" aria-labelledby="editTitle"><form id="form" novalidate>
+<h2 id="editTitle"></h2><p id="editHint"></p>
+<label><span id="loadText"></span><input type="file" id="load" accept=".json,application/json"></label>
+<div class="trio">
+<label><span id="unitsText"></span><input id="units" inputmode="numeric" maxlength="5"></label>
+<label><span id="batchText"></span><input id="batch" inputmode="numeric" maxlength="5"></label>
+<label><span id="capText"></span><input id="cap" inputmode="numeric" maxlength="5"></label>
+</div>
+<label><span id="lowText"></span><input id="low" maxlength="256"></label>
+<label><span id="highText"></span><input id="high" maxlength="256"></label>
+<label><span id="storesText"></span><textarea rows="7" id="stores" maxlength="4096" spellcheck="false"></textarea></label>
+<p role="alert" id="invalid"></p>
+<div class="tools"><button type="button" id="cancel">Cancel</button><button type="submit" class="primary" id="apply">Calculate</button></div>
+</form></dialog>
+<script type="module" src="./app.mjs"></script>
+</body></html>
