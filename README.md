@@ -1,6 +1,6 @@
 # SizeBatch
 
-[简体中文](#简体中文)
+[Open SizeBatch](https://loaff123.github.io/sizebatch/) · [简体中文](#简体中文)
 
 Store 7 can switch between two carton mixes without increasing the shortage across ten stores. One mix leaves the store short of XS and S. The other leaves it short of M and L. Both miss three units.
 
