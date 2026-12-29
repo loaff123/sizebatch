@@ -1,0 +1,5 @@
+Launch verified across 86472 partitions and 101 allowed recipes
+PASS seed 500173, 543 exhaustive jobs and 2173 cap decisions
+548 tied decisions, 297 with variable pairings, 17 corruptions caught
+All 2109 ranks checked across 546 tied caps from 163 distinct jobs
+Closed form at caps 4 to 6 confirmed 13668990882508825600000000 optimal plans and all pair counts

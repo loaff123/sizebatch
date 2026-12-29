@@ -1,0 +1,1784 @@
+{
+  "seed": 1397316165,
+  "design": "Xorshift32 synthetic paired jobs. Two demand shapes, each with the same stores tested at batch 1 and ceil(16–32% of cartons). One JS thread, no timeout. Each method returns all caps, fresh cache, 24 warmups, all 24 method orders six times per stratum. Timings exclude witness checks. Only full counts optima.",
+  "measures": "Final cap only for quality. Excess is additional missing units vs full. Equal both means equal missing units and equal number of distinct recipes. Examples include the first matching case and the maximum local gap.",
+  "overall": {
+    "jobs": 576,
+    "fullMissing": 33845,
+    "pooled": {
+      "totalMissing": 56398,
+      "excess": 22553,
+      "maxExcess": 171,
+      "equalMissing": 1,
+      "equalBoth": 1
+    },
+    "divisive": {
+      "totalMissing": 34176,
+      "excess": 331,
+      "maxExcess": 26,
+      "equalMissing": 504,
+      "equalBoth": 504
+    },
+    "local": {
+      "totalMissing": 34078,
+      "excess": 233,
+      "maxExcess": 26,
+      "equalMissing": 534,
+      "equalBoth": 534
+    }
+  },
+  "strata": {
+    "diffuseLoose": {
+      "jobs": 144,
+      "fullMissing": 9096,
+      "pooled": {
+        "totalMissing": 16340,
+        "excess": 7244,
+        "maxExcess": 145,
+        "equalMissing": 0,
+        "equalBoth": 0
+      },
+      "divisive": {
+        "totalMissing": 9155,
+        "excess": 59,
+        "maxExcess": 12,
+        "equalMissing": 123,
+        "equalBoth": 123
+      },
+      "local": {
+        "totalMissing": 9109,
+        "excess": 13,
+        "maxExcess": 8,
+        "equalMissing": 141,
+        "equalBoth": 141
+      }
+    },
+    "diffuseTight": {
+      "jobs": 144,
+      "fullMissing": 10361,
+      "pooled": {
+        "totalMissing": 16340,
+        "excess": 5979,
+        "maxExcess": 141,
+        "equalMissing": 0,
+        "equalBoth": 0
+      },
+      "divisive": {
+        "totalMissing": 10575,
+        "excess": 214,
+        "maxExcess": 18,
+        "equalMissing": 109,
+        "equalBoth": 109
+      },
+      "local": {
+        "totalMissing": 10530,
+        "excess": 169,
+        "maxExcess": 17,
+        "equalMissing": 116,
+        "equalBoth": 116
+      }
+    },
+    "clusteredLoose": {
+      "jobs": 144,
+      "fullMissing": 6833,
+      "pooled": {
+        "totalMissing": 11859,
+        "excess": 5026,
+        "maxExcess": 171,
+        "equalMissing": 0,
+        "equalBoth": 0
+      },
+      "divisive": {
+        "totalMissing": 6836,
+        "excess": 3,
+        "maxExcess": 1,
+        "equalMissing": 141,
+        "equalBoth": 141
+      },
+      "local": {
+        "totalMissing": 6834,
+        "excess": 1,
+        "maxExcess": 1,
+        "equalMissing": 143,
+        "equalBoth": 143
+      }
+    },
+    "clusteredTight": {
+      "jobs": 144,
+      "fullMissing": 7555,
+      "pooled": {
+        "totalMissing": 11859,
+        "excess": 4304,
+        "maxExcess": 158,
+        "equalMissing": 1,
+        "equalBoth": 1
+      },
+      "divisive": {
+        "totalMissing": 7610,
+        "excess": 55,
+        "maxExcess": 26,
+        "equalMissing": 131,
+        "equalBoth": 131
+      },
+      "local": {
+        "totalMissing": 7605,
+        "excess": 50,
+        "maxExcess": 26,
+        "equalMissing": 134,
+        "equalBoth": 134
+      }
+    }
+  },
+  "byCap": {
+    "2": {
+      "jobs": 140,
+      "fullMissing": 10052,
+      "pooled": {
+        "totalMissing": 14462,
+        "excess": 4410,
+        "maxExcess": 111,
+        "equalMissing": 0,
+        "equalBoth": 0
+      },
+      "divisive": {
+        "totalMissing": 10052,
+        "excess": 0,
+        "maxExcess": 0,
+        "equalMissing": 140,
+        "equalBoth": 140
+      },
+      "local": {
+        "totalMissing": 10052,
+        "excess": 0,
+        "maxExcess": 0,
+        "equalMissing": 140,
+        "equalBoth": 140
+      }
+    },
+    "3": {
+      "jobs": 156,
+      "fullMissing": 9406,
+      "pooled": {
+        "totalMissing": 15606,
+        "excess": 6200,
+        "maxExcess": 171,
+        "equalMissing": 0,
+        "equalBoth": 0
+      },
+      "divisive": {
+        "totalMissing": 9507,
+        "excess": 101,
+        "maxExcess": 26,
+        "equalMissing": 136,
+        "equalBoth": 136
+      },
+      "local": {
+        "totalMissing": 9461,
+        "excess": 55,
+        "maxExcess": 26,
+        "equalMissing": 147,
+        "equalBoth": 147
+      }
+    },
+    "4": {
+      "jobs": 144,
+      "fullMissing": 7626,
+      "pooled": {
+        "totalMissing": 13562,
+        "excess": 5936,
+        "maxExcess": 127,
+        "equalMissing": 1,
+        "equalBoth": 1
+      },
+      "divisive": {
+        "totalMissing": 7752,
+        "excess": 126,
+        "maxExcess": 17,
+        "equalMissing": 118,
+        "equalBoth": 118
+      },
+      "local": {
+        "totalMissing": 7732,
+        "excess": 106,
+        "maxExcess": 17,
+        "equalMissing": 128,
+        "equalBoth": 128
+      }
+    },
+    "5": {
+      "jobs": 136,
+      "fullMissing": 6761,
+      "pooled": {
+        "totalMissing": 12768,
+        "excess": 6007,
+        "maxExcess": 145,
+        "equalMissing": 0,
+        "equalBoth": 0
+      },
+      "divisive": {
+        "totalMissing": 6865,
+        "excess": 104,
+        "maxExcess": 18,
+        "equalMissing": 110,
+        "equalBoth": 110
+      },
+      "local": {
+        "totalMissing": 6833,
+        "excess": 72,
+        "maxExcess": 12,
+        "equalMissing": 119,
+        "equalBoth": 119
+      }
+    }
+  },
+  "examples": {
+    "allTie": {
+      "key": "clusteredTight",
+      "job": {
+        "units": 9,
+        "batch": 7,
+        "cap": 4,
+        "low": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "high": [
+          7,
+          9,
+          6,
+          4
+        ],
+        "stores": [
+          [
+            11,
+            14,
+            25,
+            8,
+            31
+          ],
+          [
+            2,
+            6,
+            5,
+            3,
+            6
+          ],
+          [
+            4,
+            8,
+            13,
+            6,
+            16
+          ],
+          [
+            7,
+            14,
+            19,
+            10,
+            26
+          ],
+          [
+            2,
+            1,
+            7,
+            1,
+            6
+          ]
+        ]
+      },
+      "pooled": {
+        "missing": 19,
+        "used": 1,
+        "groups": [
+          {
+            "stores": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "recipe": [
+              2,
+              3,
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      "divisive": {
+        "missing": 19,
+        "used": 1,
+        "groups": [
+          {
+            "stores": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "recipe": [
+              2,
+              3,
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      "local": {
+        "missing": 19,
+        "used": 1,
+        "groups": [
+          {
+            "stores": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "recipe": [
+              2,
+              3,
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      "full": {
+        "missing": 19,
+        "used": 1,
+        "groups": [
+          {
+            "stores": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "recipe": [
+              2,
+              3,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    "localGain": {
+      "key": "diffuseLoose",
+      "job": {
+        "units": 12,
+        "batch": 1,
+        "cap": 4,
+        "low": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "high": [
+          6,
+          12,
+          6,
+          9
+        ],
+        "stores": [
+          [
+            11,
+            67,
+            16,
+            8,
+            20
+          ],
+          [
+            12,
+            50,
+            18,
+            63,
+            37
+          ],
+          [
+            10,
+            23,
+            38,
+            26,
+            24
+          ],
+          [
+            9,
+            25,
+            63,
+            30,
+            6
+          ],
+          [
+            5,
+            17,
+            3,
+            13,
+            24
+          ],
+          [
+            3,
+            11,
+            9,
+            16,
+            7
+          ],
+          [
+            9,
+            36,
+            26,
+            17,
+            28
+          ]
+        ]
+      },
+      "pooled": {
+        "missing": 147,
+        "used": 1,
+        "groups": [
+          {
+            "stores": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "recipe": [
+              4,
+              2,
+              3,
+              3
+            ]
+          }
+        ]
+      },
+      "divisive": {
+        "missing": 79,
+        "used": 4,
+        "groups": [
+          {
+            "stores": [
+              5,
+              6
+            ],
+            "recipe": [
+              4,
+              3,
+              2,
+              3
+            ]
+          },
+          {
+            "stores": [
+              1,
+              4
+            ],
+            "recipe": [
+              4,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "stores": [
+              0
+            ],
+            "recipe": [
+              6,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "stores": [
+              2,
+              3
+            ],
+            "recipe": [
+              3,
+              4,
+              3,
+              2
+            ]
+          }
+        ]
+      },
+      "local": {
+        "missing": 78,
+        "used": 4,
+        "groups": [
+          {
+            "stores": [
+              2,
+              5,
+              6
+            ],
+            "recipe": [
+              4,
+              3,
+              2,
+              3
+            ]
+          },
+          {
+            "stores": [
+              1,
+              4
+            ],
+            "recipe": [
+              4,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "stores": [
+              0
+            ],
+            "recipe": [
+              6,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "stores": [
+              3
+            ],
+            "recipe": [
+              2,
+              7,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      "full": {
+        "missing": 78,
+        "used": 4,
+        "groups": [
+          {
+            "stores": [
+              0
+            ],
+            "recipe": [
+              6,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "stores": [
+              1,
+              4
+            ],
+            "recipe": [
+              4,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "stores": [
+              2,
+              5,
+              6
+            ],
+            "recipe": [
+              4,
+              3,
+              2,
+              3
+            ]
+          },
+          {
+            "stores": [
+              3
+            ],
+            "recipe": [
+              2,
+              7,
+              2,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "localMiss": {
+      "key": "clusteredTight",
+      "job": {
+        "units": 8,
+        "batch": 10,
+        "cap": 5,
+        "low": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "high": [
+          6,
+          8,
+          7,
+          2
+        ],
+        "stores": [
+          [
+            9,
+            7,
+            41,
+            9,
+            22
+          ],
+          [
+            3,
+            5,
+            10,
+            7,
+            1
+          ],
+          [
+            6,
+            6,
+            18,
+            12,
+            2
+          ],
+          [
+            2,
+            2,
+            6,
+            1,
+            4
+          ],
+          [
+            5,
+            8,
+            19,
+            14,
+            2
+          ],
+          [
+            9,
+            8,
+            41,
+            5,
+            20
+          ],
+          [
+            4,
+            4,
+            3,
+            11,
+            8
+          ],
+          [
+            10,
+            18,
+            40,
+            29,
+            4
+          ],
+          [
+            9,
+            13,
+            32,
+            20,
+            3
+          ]
+        ]
+      },
+      "pooled": {
+        "missing": 76,
+        "used": 1,
+        "groups": [
+          {
+            "stores": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "recipe": [
+              1,
+              4,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      "divisive": {
+        "missing": 49,
+        "used": 3,
+        "groups": [
+          {
+            "stores": [
+              1,
+              2,
+              8
+            ],
+            "recipe": [
+              2,
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "stores": [
+              4,
+              7
+            ],
+            "recipe": [
+              1,
+              4,
+              3,
+              0
+            ]
+          },
+          {
+            "stores": [
+              0,
+              3,
+              5,
+              6
+            ],
+            "recipe": [
+              1,
+              4,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "local": {
+        "missing": 49,
+        "used": 3,
+        "groups": [
+          {
+            "stores": [
+              1,
+              2,
+              8
+            ],
+            "recipe": [
+              2,
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "stores": [
+              4,
+              7
+            ],
+            "recipe": [
+              1,
+              4,
+              3,
+              0
+            ]
+          },
+          {
+            "stores": [
+              0,
+              3,
+              5,
+              6
+            ],
+            "recipe": [
+              1,
+              4,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "full": {
+        "missing": 43,
+        "used": 4,
+        "groups": [
+          {
+            "stores": [
+              0,
+              5
+            ],
+            "recipe": [
+              1,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "stores": [
+              1,
+              8
+            ],
+            "recipe": [
+              2,
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "stores": [
+              2,
+              3,
+              6
+            ],
+            "recipe": [
+              1,
+              3,
+              2,
+              2
+            ]
+          },
+          {
+            "stores": [
+              4,
+              7
+            ],
+            "recipe": [
+              1,
+              4,
+              3,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "sameCountMiss": {
+      "key": "diffuseTight",
+      "job": {
+        "units": 17,
+        "batch": 12,
+        "cap": 3,
+        "low": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "high": [
+          14,
+          15,
+          10,
+          8,
+          9
+        ],
+        "stores": [
+          [
+            12,
+            7,
+            30,
+            27,
+            55,
+            60
+          ],
+          [
+            6,
+            12,
+            19,
+            25,
+            23,
+            8
+          ],
+          [
+            8,
+            15,
+            17,
+            9,
+            24,
+            52
+          ],
+          [
+            12,
+            28,
+            11,
+            63,
+            63,
+            47
+          ],
+          [
+            10,
+            37,
+            19,
+            50,
+            30,
+            45
+          ],
+          [
+            10,
+            13,
+            48,
+            55,
+            18,
+            9
+          ],
+          [
+            2,
+            7,
+            8,
+            5,
+            1,
+            8
+          ],
+          [
+            9,
+            45,
+            45,
+            4,
+            23,
+            25
+          ],
+          [
+            1,
+            1,
+            3,
+            4,
+            4,
+            2
+          ]
+        ]
+      },
+      "pooled": {
+        "missing": 187,
+        "used": 1,
+        "groups": [
+          {
+            "stores": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "recipe": [
+              2,
+              3,
+              5,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "divisive": {
+        "missing": 106,
+        "used": 3,
+        "groups": [
+          {
+            "stores": [
+              1,
+              3,
+              4,
+              8
+            ],
+            "recipe": [
+              2,
+              2,
+              5,
+              4,
+              4
+            ]
+          },
+          {
+            "stores": [
+              0,
+              2
+            ],
+            "recipe": [
+              2,
+              3,
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "stores": [
+              5,
+              6,
+              7
+            ],
+            "recipe": [
+              4,
+              5,
+              4,
+              2,
+              2
+            ]
+          }
+        ]
+      },
+      "local": {
+        "missing": 106,
+        "used": 3,
+        "groups": [
+          {
+            "stores": [
+              1,
+              3,
+              4,
+              8
+            ],
+            "recipe": [
+              2,
+              2,
+              5,
+              4,
+              4
+            ]
+          },
+          {
+            "stores": [
+              0,
+              2
+            ],
+            "recipe": [
+              2,
+              3,
+              2,
+              4,
+              6
+            ]
+          },
+          {
+            "stores": [
+              5,
+              6,
+              7
+            ],
+            "recipe": [
+              4,
+              5,
+              4,
+              2,
+              2
+            ]
+          }
+        ]
+      },
+      "full": {
+        "missing": 103,
+        "used": 3,
+        "groups": [
+          {
+            "stores": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "recipe": [
+              2,
+              2,
+              4,
+              4,
+              5
+            ]
+          },
+          {
+            "stores": [
+              1,
+              5
+            ],
+            "recipe": [
+              2,
+              5,
+              6,
+              3,
+              1
+            ]
+          },
+          {
+            "stores": [
+              6,
+              7,
+              8
+            ],
+            "recipe": [
+              5,
+              5,
+              1,
+              3,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    "largestLocalMiss": {
+      "key": "clusteredTight",
+      "job": {
+        "units": 16,
+        "batch": 20,
+        "cap": 3,
+        "low": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "high": [
+          5,
+          11,
+          13,
+          5,
+          8
+        ],
+        "stores": [
+          [
+            2,
+            7,
+            8,
+            3,
+            8,
+            2
+          ],
+          [
+            11,
+            43,
+            50,
+            35,
+            23,
+            37
+          ],
+          [
+            10,
+            37,
+            35,
+            25,
+            22,
+            30
+          ],
+          [
+            10,
+            41,
+            48,
+            21,
+            43,
+            14
+          ],
+          [
+            10,
+            37,
+            25,
+            49,
+            37,
+            25
+          ],
+          [
+            10,
+            37,
+            49,
+            21,
+            43,
+            10
+          ],
+          [
+            8,
+            35,
+            38,
+            19,
+            40,
+            5
+          ],
+          [
+            8,
+            25,
+            25,
+            43,
+            35,
+            22
+          ]
+        ]
+      },
+      "pooled": {
+        "missing": 165,
+        "used": 1,
+        "groups": [
+          {
+            "stores": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "recipe": [
+              4,
+              4,
+              2,
+              4,
+              2
+            ]
+          }
+        ]
+      },
+      "divisive": {
+        "missing": 112,
+        "used": 2,
+        "groups": [
+          {
+            "stores": [
+              1,
+              2,
+              4,
+              7
+            ],
+            "recipe": [
+              4,
+              3,
+              3,
+              3,
+              3
+            ]
+          },
+          {
+            "stores": [
+              0,
+              3,
+              5,
+              6
+            ],
+            "recipe": [
+              4,
+              5,
+              2,
+              4,
+              1
+            ]
+          }
+        ]
+      },
+      "local": {
+        "missing": 112,
+        "used": 2,
+        "groups": [
+          {
+            "stores": [
+              1,
+              2,
+              4,
+              7
+            ],
+            "recipe": [
+              4,
+              3,
+              3,
+              3,
+              3
+            ]
+          },
+          {
+            "stores": [
+              0,
+              3,
+              5,
+              6
+            ],
+            "recipe": [
+              4,
+              5,
+              2,
+              4,
+              1
+            ]
+          }
+        ]
+      },
+      "full": {
+        "missing": 86,
+        "used": 3,
+        "groups": [
+          {
+            "stores": [
+              0,
+              4,
+              7
+            ],
+            "recipe": [
+              3,
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          {
+            "stores": [
+              1,
+              2
+            ],
+            "recipe": [
+              4,
+              4,
+              3,
+              2,
+              3
+            ]
+          },
+          {
+            "stores": [
+              3,
+              5,
+              6
+            ],
+            "recipe": [
+              4,
+              5,
+              2,
+              4,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "stress": [
+    {
+      "key": "diffuse",
+      "job": {
+        "units": 48,
+        "batch": 1,
+        "cap": 6,
+        "low": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "high": [
+          31,
+          16,
+          40,
+          34,
+          7,
+          27,
+          16,
+          36
+        ],
+        "stores": [
+          [
+            7,
+            56,
+            28,
+            52,
+            49,
+            31,
+            42,
+            28,
+            52
+          ],
+          [
+            2,
+            9,
+            19,
+            5,
+            13,
+            6,
+            12,
+            9,
+            12
+          ],
+          [
+            3,
+            1,
+            19,
+            22,
+            14,
+            5,
+            25,
+            13,
+            25
+          ],
+          [
+            3,
+            36,
+            17,
+            3,
+            6,
+            27,
+            33,
+            27,
+            1
+          ],
+          [
+            4,
+            21,
+            13,
+            26,
+            18,
+            29,
+            40,
+            27,
+            16
+          ],
+          [
+            1,
+            3,
+            0,
+            6,
+            7,
+            8,
+            4,
+            9,
+            5
+          ],
+          [
+            4,
+            16,
+            28,
+            2,
+            56,
+            21,
+            7,
+            21,
+            28
+          ],
+          [
+            5,
+            43,
+            2,
+            26,
+            46,
+            50,
+            22,
+            43,
+            38
+          ],
+          [
+            5,
+            29,
+            16,
+            21,
+            46,
+            56,
+            13,
+            19,
+            5
+          ],
+          [
+            12,
+            23,
+            77,
+            54,
+            96,
+            61,
+            80,
+            69,
+            88
+          ],
+          [
+            8,
+            4,
+            48,
+            66,
+            44,
+            77,
+            81,
+            22,
+            92
+          ],
+          [
+            3,
+            11,
+            27,
+            32,
+            18,
+            38,
+            5,
+            22,
+            4
+          ],
+          [
+            7,
+            56,
+            91,
+            74,
+            17,
+            22,
+            30,
+            65,
+            4
+          ],
+          [
+            7,
+            109,
+            17,
+            39,
+            100,
+            26,
+            39,
+            65,
+            4
+          ]
+        ]
+      },
+      "missing": 391,
+      "used": 6,
+      "count": "119250"
+    },
+    {
+      "key": "ties",
+      "job": {
+        "units": 48,
+        "batch": 2,
+        "cap": 6,
+        "low": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "high": [
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "stores": [
+          [
+            1,
+            0,
+            0,
+            0,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          [
+            1,
+            0,
+            15,
+            15,
+            0,
+            0,
+            15,
+            15,
+            15
+          ],
+          [
+            1,
+            0,
+            15,
+            15,
+            15,
+            15,
+            0,
+            0,
+            15
+          ],
+          [
+            1,
+            15,
+            0,
+            15,
+            0,
+            15,
+            0,
+            15,
+            15
+          ],
+          [
+            1,
+            15,
+            0,
+            15,
+            15,
+            0,
+            15,
+            0,
+            15
+          ],
+          [
+            1,
+            15,
+            15,
+            0,
+            0,
+            15,
+            15,
+            0,
+            15
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          [
+            1,
+            0,
+            15,
+            15,
+            0,
+            0,
+            15,
+            15,
+            15
+          ],
+          [
+            1,
+            0,
+            15,
+            15,
+            15,
+            15,
+            0,
+            0,
+            15
+          ],
+          [
+            1,
+            15,
+            0,
+            15,
+            0,
+            15,
+            0,
+            15,
+            15
+          ],
+          [
+            1,
+            15,
+            0,
+            15,
+            15,
+            0,
+            15,
+            0,
+            15
+          ],
+          [
+            1,
+            15,
+            15,
+            0,
+            0,
+            15,
+            15,
+            0,
+            15
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          [
+            1,
+            0,
+            15,
+            15,
+            0,
+            0,
+            15,
+            15,
+            15
+          ]
+        ]
+      },
+      "missing": 378,
+      "used": 6,
+      "count": "223791826559184142336000000"
+    }
+  ],
+  "ms": {
+    "pooled": {
+      "p50": 0.004667,
+      "p95": 0.009214,
+      "max": 0.072429
+    },
+    "divisive": {
+      "p50": 0.16569,
+      "p95": 1.026118,
+      "max": 2.986366
+    },
+    "local": {
+      "p50": 0.173061,
+      "p95": 1.094922,
+      "max": 4.781455
+    },
+    "full": {
+      "p50": 0.15259,
+      "p95": 0.563751,
+      "max": 1.828509
+    },
+    "diffuse": 158.170157,
+    "ties": 139.794
+  },
+  "rssKiB": 99488
+}
